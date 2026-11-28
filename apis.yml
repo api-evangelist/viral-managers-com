@@ -1,0 +1,23 @@
+aid: viral-managers-com
+name: viral-managers-com
+description: 'viral-managers-com is a company surfaced via the API Evangelist harvest backlog (source:
+  mcp-registry) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/viral-managers-com/apis.yml
+x-type: company
+x-source: harvest:mcp-registry
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-11-27'
+modified: '2026-11-27'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://viral-managers.com/
